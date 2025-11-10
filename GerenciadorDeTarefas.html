@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checklist de Tarefas</title>
+    <link rel="stylesheet" href="GerenciadorDeTarefas.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Checklist de Tarefas</h1>
+        <div class="input-container">
+            <input type="text" id="taskInput" placeholder="Adicione uma nova tarefa...">
+            <button id="addTaskBtn">Adicionar</button>
+        </div>
+
+        <div class="task-container">
+            <div class="task-column" id="pendingTasks">
+                <h2>Pendentes</h2>
+                <ul id="pendingList"></ul>
+            </div>
+            <div class="task-column" id="inProgressTasks">
+                <h2>Em Andamento</h2>
+                <ul id="inProgressList"></ul>
+            </div>
+            <div class="task-column" id="completedTasks">
+                <h2>Concluídas</h2>
+                <ul id="completedList"></ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy;Itinn Corporation 2025'</p>
+    </footer>
+
+    <script src="GerenciadorDeTarefas.js"></script>
+</body>
+</html>

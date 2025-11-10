@@ -1,0 +1,183 @@
+/* GerenciadorDeTarefas.css */
+
+/* Reset e fontes */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Corpo principal */
+body {
+    background: linear-gradient(135deg, #002519, #016b49, #0b3629);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Container principal */
+.container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    width: 90%;
+    max-width: 800px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Título */
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #08130b, 0 0 20px #00ff95;
+}
+
+/* Área de entrada */
+.input-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    width: 70%;
+    background: rgba(0, 49, 26, 0.2);
+    color: #ffffff;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 5px #016b49;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    box-shadow: 0 0 10px #01804b, 0 0 20px #00ffaa;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(90deg, #016b49, #014932);
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 0 10px #02fa4c;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #002419, #00160f);
+}
+
+/* Colunas de tarefas */
+.task-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.task-column {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    padding: 15px;
+    width: 30%;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.task-column::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    border: 2px solid #016b49;
+    border-radius: 10px;
+    opacity: 0.5;
+    transition: opacity 0.3s ease;
+}
+
+.task-column:hover::before {
+    opacity: 1;
+}
+
+/* Título das colunas */
+h2 {
+    margin-bottom: 10px;
+    font-size: 1.5em;
+    text-shadow: 0 0 5px #016b49;
+}
+
+/* Listas */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* Itens da lista (tarefas) */
+li {
+    display: flex; /* ✅ organiza texto e botão lado a lado */
+    justify-content: space-between; /* texto à esquerda, botão à direita */
+    align-items: center; /* centraliza verticalmente */
+    background: rgba(255, 255, 255, 0.3);
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background 0.3s ease, transform 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Efeito hover nas tarefas */
+li:hover {
+    background: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px #00ffae;
+}
+
+/* Botão de remover */
+li .remove {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: #fff;
+    border-radius: 4px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+li .remove:hover {
+    background: rgba(255, 255, 255, 0.4);
+    transform: scale(1.05);
+}
+
+/* Tarefas concluídas */
+li.completed {
+    background: rgba(0, 255, 170, 0.2);
+    text-decoration: line-through;
+    color: #b5fbdc;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 20px;
+    color: #00ffaa;
+    font-size: 0.8em;
+    text-shadow: 0 0 5px #012419;
+}
